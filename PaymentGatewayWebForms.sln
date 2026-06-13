@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "PaymentGatewayWebForms", ".", "{A60E62E8-1A8A-4BC5-A34C-1A6BF795AB73}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/PaymentGatewayWebForms"
+		Debug.AspNetCompiler.PhysicalPath = ".\\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\\PaymentGatewayWebForms\\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/PaymentGatewayWebForms"
+		Release.AspNetCompiler.PhysicalPath = ".\\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\\PaymentGatewayWebForms\\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "54321"
+		SlnRelativePath = ".\\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A60E62E8-1A8A-4BC5-A34C-1A6BF795AB73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A60E62E8-1A8A-4BC5-A34C-1A6BF795AB73}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A60E62E8-1A8A-4BC5-A34C-1A6BF795AB73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A60E62E8-1A8A-4BC5-A34C-1A6BF795AB73}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
